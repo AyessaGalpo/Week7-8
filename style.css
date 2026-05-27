@@ -1,0 +1,86 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #e6d6f9, #d6c6f9); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.calculator {
+  background: #e6d6f9; 
+  border-radius: 25px;
+  padding: 40px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  text-align: center;
+  width: 400px;
+  color: black;
+  position: relative;
+}
+
+.calculator h2 {
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+input {
+  width: 160px;
+  padding: 14px;
+  margin: 10px;
+  border: none;
+  border-radius: 12px;
+  background: #f0f0f0;
+  font-size: 18px;
+  text-align: center;
+  color: black;
+}
+
+button {
+  padding: 14px 20px;
+  margin: 8px;
+  border: none;
+  border-radius: 12px;
+  background: #cbb7f9;
+  color: black;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #b39ef9;
+  transform: scale(1.08);
+}
+
+#result {
+  margin-top: 25px;
+  font-size: 20px;
+  font-weight: bold;
+  background: #000000; 
+  padding: 15px;
+  border-radius: 12px;
+  color: #ffffff; 
+}
+
+/* Popup styling */
+.popup {
+  display: none;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #d6c6f9; 
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  color: black;
+  text-align: center;
+}
+
+.popup button {
+  margin-top: 10px;
+  background: #b39ef9;
+  color: black;
+}
